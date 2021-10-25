@@ -1,5 +1,6 @@
 ## 기술 스택
 
+### 기술 스택 표
 | division        | stack                             |
 | --------------- | --------------------------------- |
 | Web             | ![Babel](https://img.shields.io/badge/babel-v7.12.3-yellow?logo=babel) ![Webpack](https://img.shields.io/badge/webpack-v5.6.0-skyblue?logo=webpack)  ![socket.io](https://img.shields.io/badge/socket.io-v3.0.3-white?logo=socket.io)                  |
