@@ -1,7 +1,5 @@
 # Welcome to the web07-boostCam wiki!
 
-# [Home](https://github.com/boostcampwm-2021/web07-boostCam/wiki)
-
 <h2>Daily Scrum</h2>
 <ul>
 <li><a href = "https://github.com/boostcampwm-2021/web07-boostCam/wiki/Daily-Scrum-2021.10.26">2021.10.26</a></li>
