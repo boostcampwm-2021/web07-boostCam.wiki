@@ -1,5 +1,9 @@
 # [Home](https://github.com/boostcampwm-2021/web07-boostCam/wiki)
 
+<h2>Daily Scrum</h2>
+<ul>
+</ul>
+
 <h2>Meeting Notes</h2>
 <ul>
 <li><a href = "https://github.com/boostcampwm-2021/web07-boostCam/wiki/Day01---2021.10.25">2021.10.25</a></li>
