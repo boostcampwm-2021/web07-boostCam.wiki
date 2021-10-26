@@ -1,4 +1,4 @@
-[Home](https://github.com/boostcampwm-2021/web07-boostCam/wiki)
+### [Home](https://github.com/boostcampwm-2021/web07-boostCam/wiki)
 
 <hr/>
 
