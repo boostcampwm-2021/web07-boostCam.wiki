@@ -16,3 +16,5 @@
 ## [Tech Stack](https://github.com/boostcampwm-2021/web07-boostCam/wiki/Tech-Stack)
 
 ## [Backlog](https://docs.google.com/spreadsheets/d/1nLVZj_AzoS1CQtwPZ0ZvqdY-gu4XBjWqHSLVMXbLaxs/edit#gid=0)
+
+## [Mockup](https://ovenapp.io/view/GlK9xus9VNe0IyFPGmHn7L4tag074ha0/eOZgH)
