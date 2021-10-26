@@ -2,13 +2,13 @@
 
 <h2>Daily Scrum</h2>
 <ul>
-<li><a href = "https://github.com/boostcampwm-2021/web07-boostCam/wiki/Meeting-Notes---2021.10.25">2021.10.26</a></li>
+<li><a href = "https://github.com/boostcampwm-2021/web07-boostCam/wiki/Daily-Scrum-2021.10.25">2021.10.26</a></li>
 </ul>
 
 <h2>Meeting Notes</h2>
 <ul>
-<li><a href = "https://github.com/boostcampwm-2021/web07-boostCam/wiki/Meeting-Note--2021.10.25">2021.10.25</a></li>
-<li><a href = "https://github.com/boostcampwm-2021/web07-boostCam/wiki/Meeting-Note--2021.10.26">2021.10.26</a></li>
+<li><a href = "https://github.com/boostcampwm-2021/web07-boostCam/wiki/Meeting-Note-2021.10.25">2021.10.25</a></li>
+<li><a href = "https://github.com/boostcampwm-2021/web07-boostCam/wiki/Meeting-Note-2021.10.26">2021.10.26</a></li>
 </ul>
 
 ## [Ground Rule](https://github.com/boostcampwm-2021/web07-boostCam/wiki/Team-Ground-Rule)
