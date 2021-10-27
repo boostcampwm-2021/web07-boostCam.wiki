@@ -32,3 +32,5 @@ Meeting Notes
 [Backlog](https://docs.google.com/spreadsheets/d/1nLVZj_AzoS1CQtwPZ0ZvqdY-gu4XBjWqHSLVMXbLaxs/edit#gid=0)
 
 [Mockup](https://www.figma.com/file/YieKfTeprOfrdftsWDvmzN/boostCam?node-id=5%3A31)
+
+[Proposal](https://docs.google.com/presentation/d/1CMu3LHJmwsUydwi0grAzuaGcXTTmatm5mvMyuJue2Rs/edit?usp=sharing)
