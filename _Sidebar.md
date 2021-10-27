@@ -31,4 +31,4 @@ Meeting Notes
 
 [Backlog](https://docs.google.com/spreadsheets/d/1nLVZj_AzoS1CQtwPZ0ZvqdY-gu4XBjWqHSLVMXbLaxs/edit#gid=0)
 
-[Mockup](https://ovenapp.io/view/NSGaO6z3pO32RHBwXgicdLoKiDIUHExz/ItmVm)
+[Mockup](https://www.figma.com/file/YieKfTeprOfrdftsWDvmzN/boostCam?node-id=5%3A31)
