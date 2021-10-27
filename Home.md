@@ -1,20 +1,19 @@
 # Welcome to the web07-boostCam wiki!
 
-<h2>Daily Scrum</h2>
-<ul>
-<li><a href = "https://github.com/boostcampwm-2021/web07-boostCam/wiki/Daily-Scrum-2021.10.26">2021.10.26</a></li>
-</ul>
+## 주제
+boostCam - 캠 기능이 들어간 종합 메신저 앱
 
-<h2>Meeting Notes</h2>
-<ul>
-<li><a href = "https://github.com/boostcampwm-2021/web07-boostCam/wiki/Meeting-Note-2021.10.25">2021.10.25</a></li>
-<li><a href = "https://github.com/boostcampwm-2021/web07-boostCam/wiki/Meeting-Note-2021.10.26">2021.10.26</a></li>
-</ul>
+## 구성원
+|[J011 권재호](https://github.com/korung3195)|[J037 김신혁](https://github.com/rlatls1997)|[J092 박준석](https://github.com/Suppplier?tab=repositories)|[J103 성기혁](https://github.com/kihyuk-sung)|
+|------|---|---|------|
+|<img src="https://avatars.githubusercontent.com/u/76931330?v=4" width="80"> |<img src="https://avatars.githubusercontent.com/u/62635664?v=4" width="80">|<img src="https://avatars.githubusercontent.com/u/49611158?v=4" width="80">|<img src="https://avatars.githubusercontent.com/u/75236235?v=4" width="80">|
 
-## [Ground Rule](https://github.com/boostcampwm-2021/web07-boostCam/wiki/Team-Ground-Rule)
+## [그라운드 룰](https://github.com/boostcampwm-2021/web07-boostCam/wiki/Team-Ground-Rule)
 
-## [Tech Stack](https://github.com/boostcampwm-2021/web07-boostCam/wiki/Tech-Stack)
+## [기술 스택](https://github.com/boostcampwm-2021/web07-boostCam/wiki/Tech-Stack)
 
-## [Backlog](https://docs.google.com/spreadsheets/d/1nLVZj_AzoS1CQtwPZ0ZvqdY-gu4XBjWqHSLVMXbLaxs/edit#gid=0)
+## [목업](https://www.figma.com/file/YieKfTeprOfrdftsWDvmzN/boostCam?node-id=5%3A31)
 
-## [Mockup](https://ovenapp.io/view/GlK9xus9VNe0IyFPGmHn7L4tag074ha0/eOZgH)
+## [백로그](https://docs.google.com/spreadsheets/d/1nLVZj_AzoS1CQtwPZ0ZvqdY-gu4XBjWqHSLVMXbLaxs/edit#gid=0)
+
+## [기획서](https://docs.google.com/presentation/d/1CMu3LHJmwsUydwi0grAzuaGcXTTmatm5mvMyuJue2Rs/edit?usp=sharing)
