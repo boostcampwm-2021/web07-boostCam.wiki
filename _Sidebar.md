@@ -35,3 +35,5 @@ Meeting Notes
 [Mockup](https://www.figma.com/file/YieKfTeprOfrdftsWDvmzN/boostCam?node-id=5%3A31)
 
 [Proposal](https://docs.google.com/presentation/d/1CMu3LHJmwsUydwi0grAzuaGcXTTmatm5mvMyuJue2Rs/edit?usp=sharing)
+
+[Setting](https://github.com/boostcampwm-2021/web07-boostCam/wiki/Setting)
