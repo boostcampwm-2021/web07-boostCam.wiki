@@ -39,3 +39,7 @@ Meeting Notes
 [Proposal](https://docs.google.com/presentation/d/1CMu3LHJmwsUydwi0grAzuaGcXTTmatm5mvMyuJue2Rs/edit?usp=sharing)
 
 [Setting](https://github.com/boostcampwm-2021/web07-boostCam/wiki/Setting)
+
+<hr/>
+
+[NestJS 간단 사용법](https://gist.github.com/kihyuk-sung/bbf46e280ea3845472a8085430ed2179)
