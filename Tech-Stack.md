@@ -11,7 +11,22 @@
 | Formatting      | ![eslint](https://img.shields.io/badge/eslint-purple?logo=eslint&colorA=gray)  ![prettier](https://img.shields.io/badge/prettier-yellow?logo=prettier&colorA=gray)       |
 | DB | ![redis](https://img.shields.io/badge/redis-red?logo=redis&colorA=gray) ![mysql](https://img.shields.io/badge/mysql-blue?logo=mySQL&colorA=gray) |
 
+## 선정 이유
+    - NestJS
+        - Typescript를 매우 잘 지원
+        - 고도로 테스트 가능하고 확장 가능하며 느슨하게 결합되고 유지관리가 쉬운 애플리케이션을 만들 수 있는 즉시 사용가능한 애플리케이션 아키텍처를 제공
+        - 비동기 지원
+        - vanilla express는 구조화된 아키텍처를 제공하지 않기 때문에, 잘 짜인 아키텍처를 경험하는 것도 좋은 학습 기회라고 판단함
+    - TypeScript 
+        - 엄격한 타입 체크로 오류 발생을 최소화하고, 협업 시에 일어날 수 있는 타인의 코드 분석을 용이하게 하기 위해
+    - redis
+        - 세션과 같은 단순하게 관리할 수 있는 데이터의 경우 redis 를 사용하는 것이 더 편할 것이라고 판단
+        - 소켓 통신을 할 때, PubSub를 이용하여 확장성을 고려한 설계를 할 수 있음
+    - socket.io
+        - 프로젝트에서 구상하고 있는 종합 메신저의 기본적인 채팅 및 실시간 통신 기능을 위해 사용
+
 ### 버전
     - v1.0 : 2021.10.25 17:34 작성됨
     - v1.1 : 2021.10.28 14:52 작성됨
     - v1.2 : 2021.10.28 16:51 작성됨
+    - v1.3 : 2021.10.29 10:24 작성됨
