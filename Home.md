@@ -18,4 +18,6 @@ boostCam - 캠 기능이 들어간 종합 메신저 앱
 
 ## [기획서](https://docs.google.com/presentation/d/1CMu3LHJmwsUydwi0grAzuaGcXTTmatm5mvMyuJue2Rs/edit?usp=sharing)
 
+## [용어정리](https://github.com/boostcampwm-2021/web07-boostCam/wiki/Terms)
+
 ## [환경설정](https://github.com/boostcampwm-2021/web07-boostCam/wiki/Setting)
