@@ -40,6 +40,8 @@ Meeting Notes
 
 [Proposal](https://docs.google.com/presentation/d/1CMu3LHJmwsUydwi0grAzuaGcXTTmatm5mvMyuJue2Rs/edit?usp=sharing)
 
+[Terms](https://github.com/boostcampwm-2021/web07-boostCam/wiki/Terms)
+
 [Setting](https://github.com/boostcampwm-2021/web07-boostCam/wiki/Setting)
 
 <hr/>
