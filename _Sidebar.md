@@ -27,11 +27,12 @@ Meeting Notes
 <li><a href = "https://github.com/boostcampwm-2021/web07-boostCam/wiki/Meeting-Note-2021.10.27">2021.10.27</a></li>
 <li><a href = "https://github.com/boostcampwm-2021/web07-boostCam/wiki/Meeting-Note-2021.10.28">2021.10.28</a></li>
 <li><a href = "https://github.com/boostcampwm-2021/web07-boostCam/wiki/Meeting-Note-2021.10.29">2021.10.29</a></li>
-<li><a href = "https://github.com/boostcampwm-2021/web07-boostCam/wiki/Meeting-Node-2021.11.01-(sprint-planning)">2021.11.01 (sprint planning)</a></li>
+<li><a href = "https://github.com/boostcampwm-2021/web07-boostCam/wiki/Meeting-Note-2021.11.01-(sprint-planning)">2021.11.01 (sprint planning)</a></li>
 <li><a href = "https://github.com/boostcampwm-2021/web07-boostCam/wiki/Meeting-Note-2021.11.02">2021.11.02</a></li>
 <li><a href = "https://github.com/boostcampwm-2021/web07-boostCam/wiki/Meeting-Note-2021.11.03">2021.11.03</a></li>
 <li><a href = "https://github.com/boostcampwm-2021/web07-boostCam/wiki/Meeting-Note-2021.11.04">2021.11.04</a></li>
 <li><a href = "https://github.com/boostcampwm-2021/web07-boostCam/wiki/Meeting-Note-2021.11.05-(peer-session)">2021.11.05 (peer session)</a></li>
+<li><a href = "https://github.com/boostcampwm-2021/web07-boostCam/wiki/Meeting-Note-2021.11.08-(sprint-planning)">2021.11.08 (sprint planning)</a></li>
 </ul>
 </details>
 
