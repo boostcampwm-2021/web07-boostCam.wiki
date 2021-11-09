@@ -5,3 +5,6 @@
 - [MediaSoup를 이용해서 SFU 방식의 WebRTC 구현 (하지 말 것)](https://www.youtube.com/watch?v=DOe7GkQgwPo)
 - [Google Codelabs WebRTC](https://codelabs.developers.google.com/codelabs/webrtc-web/#0)
 - [MDN WebRTC](https://developer.mozilla.org/en-US/docs/Web/API/WebRTC_API)
+
+# webRTC 스터디 (2021.11.09)
+<a href = "https://github.com/boostcampwm-2021/web07-boostCam/wiki/Meeting-Note-2021.11.04">회의록</a>
