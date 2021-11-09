@@ -7,4 +7,4 @@
 - [MDN WebRTC](https://developer.mozilla.org/en-US/docs/Web/API/WebRTC_API)
 
 # webRTC 스터디 (2021.11.09)
-<a href = "https://github.com/boostcampwm-2021/web07-boostCam/wiki/Meeting-Note-2021.11.04">회의록</a>
+<a href = "https://github.com/boostcampwm-2021/web07-boostCam/wiki/Meeting-Note-2021.11.09">회의록</a>
