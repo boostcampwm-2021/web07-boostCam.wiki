@@ -1,5 +1,7 @@
 # webRTC 스터디 2021.11.09
 
+<img src="https://i.imgur.com/mn5X4BP.jpg" width="400" height="300">
+
 ## 예제
 https://codelabs.developers.google.com/codelabs/webrtc-web/#
 
@@ -41,3 +43,5 @@ video track, audio track 을 0개 이상 가질 수 있다. p2p 연결 실시간
         - 임의의 방식으로 remote의 sdp를 local로 전송해야 한다.
 
 6. sdp와 icecandidate가 연결되면 이후 stream을 주고 받는다.
+
+
