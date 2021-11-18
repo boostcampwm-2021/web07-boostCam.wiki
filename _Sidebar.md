@@ -19,6 +19,7 @@ Daily Scrum
 <li><a href = "https://github.com/boostcampwm-2021/web07-boostCam/wiki/Daily-Scrum-2021.11.11">2021.11.11</a></li>
 <li><a href = "https://github.com/boostcampwm-2021/web07-boostCam/wiki/Daily-Scrum-2021.11.16">2021.11.16</a></li>
 <li><a href = "https://github.com/boostcampwm-2021/web07-boostCam/wiki/Daily-Scrum-2021.11.17">2021.11.17</a></li>
+<li><a href = "https://github.com/boostcampwm-2021/web07-boostCam/wiki/Daily-Scrum-2021.11.18">2021.11.18</a></li>
 </ul>
 </details>
 
