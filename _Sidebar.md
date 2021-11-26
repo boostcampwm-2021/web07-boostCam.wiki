@@ -47,6 +47,7 @@ Meeting Notes
 <li><a href = "https://github.com/boostcampwm-2021/web07-boostCam/wiki/Meeting-Note-2021.11.15-(sprint-planning)">2021.11.15 (sprint planning)</a></li>
 <li><a href = "https://github.com/boostcampwm-2021/web07-boostCam/wiki/Meeting-Note-2021.11.19-(peer-session)">2021.11.19 (peer session)</a></li>
 <li><a href = "https://github.com/boostcampwm-2021/web07-boostCam/wiki/Meeting-Note-2021.11.22-(sprint-planning)">2021.11.22 (sprint planning)</a></li>
+<li><a href = "https://github.com/boostcampwm-2021/web07-boostCam/wiki/Meeting-Note-2021.11.26-(peer-session)">2021.11.26 (peer session)</a></li>
 </ul>
 </details>
 
