@@ -47,10 +47,22 @@ export class MessageSessionAdapter extends IoAdapter {
 위와 같이 WebSocketAdapter를 정의합니다. [IoAdapter](https://github.com/nestjs/nest/blob/master/packages/platform-socket.io/adapters/io-adapter.ts) 내에서 WebSocketAdapter의 create 메소드 내에서 createIOServer를 이용하므로, 이를 재정의합니다.
 이때 외부에서 주입받은 session 관련 middleware를 전체 global middleware로 사용하도록 설정합니다.
 
-그러면 main.ts의 bootstrap 함수에서
+그러면 main.ts의 bootstrap 함수에서 다음과 같이 사용할 수 있습니다.
 
 ```ts
+async function bootstrap() {
+  const app = await NestFactory.create(AppModule);
+  const session = createSessionMiddleware();
+
+  // session middleware를 nestjs app에 등록
+  app.use(session);
+  // 같은 session middleware를 사용하는 IoAdapter를 사용하도록 설정
+  app.useWebSocketAdapter(new MessageSessionAdapter(app, session));
+  await app.listen(9000);
+}
 ```
+
+이때 createSessionMiddleware는 express-session 모듈을 이용하여 express session 미들웨어를 만들어서 사용합니다.
 
 
 
