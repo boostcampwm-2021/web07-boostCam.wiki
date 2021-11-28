@@ -73,6 +73,8 @@ Meeting Notes
 
 [NestJS 간단 사용법](https://gist.github.com/kihyuk-sung/bbf46e280ea3845472a8085430ed2179)
 
+[NestJS app과 socket.io에서 같은 session을 공유하는 방법](https://github.com/boostcampwm-2021/web07-boostCam/wiki/NestJS%EC%97%90%EC%84%9C-Socket.IO-express-session-%EC%82%AC%EC%9A%A9%ED%95%98%EB%8A%94-%EB%B0%A9%EB%B2%95)
+
 [WebRTC 공부 자료](https://github.com/boostcampwm-2021/web07-boostCam/wiki/WebRTC-%EA%B3%B5%EB%B6%80-%EC%9E%90%EB%A3%8C)
 
 [WebSpeech API](https://github.com/boostcampwm-2021/web07-boostCam/wiki/WebSpeech-API-%EC%84%A4%EB%AA%85)
