@@ -64,5 +64,9 @@ async function bootstrap() {
 
 이때 createSessionMiddleware는 express-session 모듈을 이용하여 express session 미들웨어를 만들어서 사용합니다.
 
+## 참고 링크
+
+https://github.com/nestjs/nest/issues/445
+https://docs.nestjs.kr/websockets/adapter
 
 
